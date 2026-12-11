@@ -36,9 +36,9 @@ body.dot-bg::before {
   z-index: -1;
   pointer-events: none;
   background-image: radial-gradient(#1F3E5A 1.5px, transparent 1.5px);
-  background-size: 24px 24px;
-  -webkit-mask-image: radial-gradient(ellipse at center, #000 40%, transparent 90%);
-  mask-image: radial-gradient(ellipse at center, #000 40%, transparent 90%);
+  background-size: 30px 30px;
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 40%, transparent 80%);
+  mask-image: radial-gradient(ellipse at center, #000 40%, transparent 80%);
 }
 
 header {
