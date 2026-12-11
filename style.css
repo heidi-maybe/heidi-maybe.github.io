@@ -20,13 +20,25 @@
 }
 
 body.dot-bg {
+  position: relative;
   margin: 0;
   min-height: 100vh;
   background-color: #1C253C;
-  background-image: radial-gradient(#385978 1.5px, transparent 1.5px);
-  background-size: 24px 24px;
   color: #f8fafc;
-  font-family: system-ui, sans-serif;
+  font-family: system-ui, sans-serif; /* Change type to something more typewriter esc */
+  overflow-x: hidden;
+}
+
+body.dot-bg::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: radial-gradient(#1F3E5A 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 70%, transparent 100%);
+  mask-image: radial-gradient(ellipse at center, #000 70%, transparent 100%);
 }
 
 header {
