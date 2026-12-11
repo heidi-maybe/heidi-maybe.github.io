@@ -1,18 +1,15 @@
 /* Color palette Ideas */
-/* Copper Color 
-        #cc8d67 
-        #baa37f
-        #a1baa1
-        #71d4cc
-        #7fe7ce 
+/* 
+        #cc8d67 add this to the palette (highlight/divider color ?)
+        #71d4cc add this to the palette (highlight/divider color ?)
         */
 
 /* Space themed
-        #1c253c
-        #1f3e5a
-        #145051
-        #281c3c
-        #3c1c31
+        #1c253c main background color
+        #1f3e5a dot background color
+        #145051 idk yet
+        #281c3c button color ?
+        #3c1c31 button color ?
          */
 
 * {
@@ -20,34 +17,52 @@
 }
 
 body.dot-bg {
-  position: relative;
-  margin: 0;
-  min-height: 100vh;
-  background-color: #1C253C;
-  color: #f8fafc;
-  font-family: system-ui, sans-serif; /* Change type to something more typewriter esc */
-  overflow-x: hidden;
+        position: relative;
+        margin: 0;
+        min-height: 100vh;
+        background-color: #1C253C;
+        color: #f8fafc;
+        font-family: system-ui, sans-serif; /* Change type to something more typewriter esc */
+        overflow-x: hidden;
 }
 
 body.dot-bg::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background-image: radial-gradient(#1F3E5A 1.5px, transparent 1.5px);
-  background-size: 24px 24px;
-  -webkit-mask-image: radial-gradient(ellipse at center, #000 70%, transparent 100%);
-  mask-image: radial-gradient(ellipse at center, #000 70%, transparent 100%);
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        background-image: radial-gradient(#1F3E5A 1.5px, transparent 1.5px);
+        background-size: 24px 24px;
+        -webkit-mask-image: radial-gradient(ellipse at center, #000 70%, transparent 100%);
+        mask-image: radial-gradient(ellipse at center, #000 70%, transparent 100%);
 }
 
 header {
-  min-height: 3.75em;
-  width: 100%;
-  padding: 0.75rem 1.5rem;
+        min-height: 3.75em;
+        width: 100%;
+        padding: 0.75rem 1.5rem;
 }
 
-section {
-  width: 100%;
-  padding: 0.75em 1.5em 0em;
+section.text {
+        width: 100%;
+        padding: 0.75em 1.5em 0em;
 }
+
+.grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+}
+
+
+.col{
+        display: flex;
+        gap: 20px;
+}
+
+@media (max-width: 600px) {
+    .grid-container {
+      grid-template-columns: 1fr;
+    }
+  }
