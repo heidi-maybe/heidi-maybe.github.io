@@ -23,26 +23,31 @@ body.engineering-bg {
   position: relative;
   margin: 0;
   min-height: 100vh;
-  background-color: #0b0f19;
+  background-color: #1C253C;
   color: #f8fafc;
-  font-family: system-ui, sans-serif;
+  font-family: system-ui, sans-serif; /* Change type to something more typewriter esc */
   overflow-x: hidden;
 }
 
-/* Mask only the background grid, not the text or layout */
 body.engineering-bg::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background-image: radial-gradient(#334155 1.5px, transparent 1.5px);
+  background-image: radial-gradient(#1F3E5A 1.5px, transparent 1.5px);
   background-size: 24px 24px;
   -webkit-mask-image: radial-gradient(ellipse at center, #000 40%, transparent 80%);
   mask-image: radial-gradient(ellipse at center, #000 40%, transparent 80%);
 }
 
 header {
+  min-height: 3.75em;
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+}
+
+section {
   min-height: 3.75em;
   width: 100%;
   padding: 0.75rem 1.5rem;
