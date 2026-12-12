@@ -2,9 +2,6 @@
 /* 
         #cc8d67 (underline and plain link hover highlights)
         #71d4cc (special decorative text color)
-        */
-
-/*
         #1c253c (main background color)
         #1f3e5a (dot background color)
         #145051 idk yet
@@ -56,12 +53,6 @@ body.dot-bg::before {
         font-size: 1.2rem;
 }
 
-.center-text {
-        justify-self: center;
-        color: #71D4CC; 
-        font-family: 'Fira Code', monospace;
-}
-
 nav {
     justify-self: end;
 }
@@ -85,7 +76,6 @@ nav {
 }
 
 /* Sections and Div Styling */
-
 header {
         min-height: 3.75em;
         width: 100%;
@@ -104,7 +94,60 @@ section.text {
 }
 
 @media (max-width: 600px) {
-    .two-col {
-      grid-template-columns: 1fr;
-    }
-  }
+        .two-col {
+                grid-template-columns: 1fr;
+        }
+        .deco-text-container {
+                display: flex; 
+                justify-content: center; 
+                align-items: center; 
+                height: 30vh !important;
+        }
+}
+
+/* Other Styles */
+.deco-text {
+        color: #71D4CC;
+        font-family: 'Fira Code', monospace;
+}
+
+.deco-text-container {
+        display: flex; 
+        justify-content: center; 
+        align-items: center; 
+        height: 100vh;
+}
+
+.button-dark {
+        background-color: #281c3c;
+        border: none;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        display: inline-block;
+        font-size: 16px;
+        margin: 4px 2px;
+        cursor: pointer;
+        border-radius: 4px;
+}
+
+.button-med {
+        background-color: #3c1c31;
+        border: none;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        display: inline-block;
+        font-size: 16px;
+        margin: 4px 2px;
+        cursor: pointer;
+        border-radius: 4px;
+}
+
+.button-dark:hover {
+        background-color: #3a2955;
+}
+
+.button-med:hover {
+        background-color: #502340;
+}
