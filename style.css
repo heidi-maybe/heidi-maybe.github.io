@@ -1,28 +1,29 @@
 /* Color palette Ideas */
 /* 
-        #cc8d67 add this to the palette (highlight/divider color ?)
-        #71d4cc add this to the palette (highlight/divider color ?)
+        #cc8d67 (underline and plain link hover highlights)
+        #71d4cc (special decorative text color)
         */
 
 /* Space themed
-        #1c253c main background color
-        #1f3e5a dot background color
+        #1c253c (main background color)
+        #1f3e5a (dot background color)
         #145051 idk yet
-        #281c3c button color ?
-        #3c1c31 button color ?
+        #281c3c (button color ?)
+        #3c1c31 (button color ?)
          */
 
 * {
   box-sizing: border-box;
 }
 
+/* Drafting paper dot esc background */
 body.dot-bg {
         position: relative;
         margin: 0;
         min-height: 100vh;
         background-color: #1C253C;
         color: #f8fafc;
-        font-family: system-ui, sans-serif; /* Change type to something more typewriter esc */
+        font-family: system-ui, sans-serif;
         overflow-x: hidden;
 }
 
@@ -38,6 +39,53 @@ body.dot-bg::before {
         mask-image: radial-gradient(ellipse at center, #000 70%, transparent 100%);
 }
 
+/* Navigation Bar Styling */
+.navbar {
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+        padding: 1rem 2rem; 
+        border-bottom: 2px solid #cc8d67;
+}
+
+.brand {
+        justify-self: start;
+        font-weight: bold;
+        text-decoration: none;
+        color: inherit;
+        font-size: 1.2rem;
+}
+
+.center-text {
+        justify-self: center;
+        color: #71D4CC; 
+        font-family: 'Fira Code', monospace;
+}
+
+nav {
+    justify-self: end;
+}
+
+.nav-links {
+        display: flex; 
+        gap: 1.5rem; 
+        list-style: none;
+        margin: 0;
+        padding: 0;
+}
+
+.nav-links a {
+        text-decoration: none;
+        color: inherit;
+}
+
+.nav-links a:hover {
+        text-decoration: underline;
+        color: #cc8d67;
+}
+
+/* Sections and Div Styling */
+
 header {
         min-height: 3.75em;
         width: 100%;
@@ -49,20 +97,14 @@ section.text {
         padding: 0.75em 1.5em 0em;
 }
 
-.grid{
+.two-col {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 10px;
 }
 
-
-.col{
-        display: flex;
-        gap: 20px;
-}
-
 @media (max-width: 600px) {
-    .grid-container {
+    .two-col {
       grid-template-columns: 1fr;
     }
   }
